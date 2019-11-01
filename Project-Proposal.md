@@ -1,11 +1,11 @@
 # Food Production and Waste Across the Planet
-Project: 
-Makenna Barton - bartonmj@uw.edu
-Jennu Rong - tianai.r.34289@gmail.com
-Ryan Huang - ryanh42@uw.edu
+Project:  
+Makenna Barton - bartonmj@uw.edu  
+Jennu Rong - tianai.r.34289@gmail.com  
+Ryan Huang - ryanh42@uw.edu  
 
-Info-201: Technical Foundations of Informatics The Information School
-University of Washington
+Info-201: Technical Foundations of Informatics The Information School  
+University of Washington  
 Autumn 2019
 
 ## Introduction
