@@ -27,4 +27,5 @@ Autumn 2019
 
 ## Information Visualizations
 ![Map Visualization](https://github.com/rongt2-1861545/INFO-201/blob/master/images/homicidesMap.png)
-![TEST ALT TEXT](https://github.com/rongt2-1861545/INFO-201/blob/master/images/BarGraph.png)# Food Production and Waste 
+This visualization shows a map of the homicides internationally in 2008. In our project, we will use similar maps that show the where food is being produced globally.
+![Bar Graph](https://github.com/rongt2-1861545/INFO-201/blob/master/images/BarGraph.png)# Food Production and Waste 
