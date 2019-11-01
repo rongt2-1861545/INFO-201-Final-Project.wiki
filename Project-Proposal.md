@@ -26,5 +26,5 @@ Autumn 2019
 <Data set #2 text>
 
 ## Information Visualizations
-![Map Visualization](images/homocidesMap.png)
+![Map Visualization](https://github.com/rongt2-1861545/INFO-201/blob/master/images/homicidesMap.png)
 ![TEST ALT TEXT](https://github.com/rongt2-1861545/INFO-201/blob/master/images/BarGraph.png)# Food Production and Waste 
