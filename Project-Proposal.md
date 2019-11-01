@@ -1,4 +1,4 @@
-# Food Production and Waste Across the Planet
+Across the Planet
 Project:  
 Makenna Barton - bartonmj@uw.edu  
 Jennu Rong - tianai.r.34289@gmail.com  
@@ -27,3 +27,4 @@ Autumn 2019
 
 ## Information Visualizations
 ![Map Visualization](images/homocidesMap.png)
+![TEST ALT TEXT](https://github.com/rongt2-1861545/INFO-201/blob/master/images/BarGraph.png)# Food Production and Waste 
