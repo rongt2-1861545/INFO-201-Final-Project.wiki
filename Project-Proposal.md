@@ -24,3 +24,6 @@ Autumn 2019
 ## Possible data sets
 <Data set #1 text>
 <Data set #2 text>
+
+## Information Visualizations
+![Map Visualization](homocidesMap.png)
