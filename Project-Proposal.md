@@ -26,4 +26,4 @@ Autumn 2019
 <Data set #2 text>
 
 ## Information Visualizations
-![Map Visualization](~/images/homocidesMap.png)
+![Map Visualization](images/homocidesMap.png)
