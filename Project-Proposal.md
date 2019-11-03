@@ -41,10 +41,10 @@ Original data fetched from http://www.fao.org/faostat/en/#data/FBS
 ## Team Work Commitments
 * Weekly Meeting Times: _Thursdays, 5:45 onwards, in addition to extra time as needed._
 * Your individual goal(s) for the project and your roles: 
-    Ryan:
-    Makenna:
-    Jenny:
-    Emran: 
+    Ryan:  
+    Makenna:  
+    Jenny:  
+    Emran:   
 
 * Weekly Communication: Facebook Messenger 
 * Feedback/Communication Challenges, as well as communication challenges and work breakdown will also be communicated across the Facebook Messenger
