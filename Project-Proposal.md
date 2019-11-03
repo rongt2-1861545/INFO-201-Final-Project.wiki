@@ -20,8 +20,8 @@ Autumn 2019
 >We will attempt to find the root cause of the issue by analyzing various aspects of the data such as food importation and exportation and hunger/waste statistics. We will then determine how these data interact with one another — for example, we may notice that a country with high food exports still has many individuals who starve — and will take note of correlations and draw conclusions based on our observations. Depending on the conclusions drawn, we may be able to propose solutions that address at least part of the problem.
 
 ## Research Questions
->What is the interplay between importation/exportation and hunger statistics? Do countries with high export statistics have higher hunger statistics? If so, why is that the case — why not simply keep the food for consumption?
->How does food waste relate to hunger in each country as a whole, and what does this say about the disparity between various parts of each country? For example, if a single country has high amounts of food waste yet has a relatively high percentage of hunger, what can we say about the distribution of food within the country? Why is this the case?
+* What is the interplay between importation/exportation and hunger statistics? Do countries with high export statistics have higher hunger statistics? If so, why is that the case — why not simply keep the food for consumption?  
+* How does food waste relate to hunger in each country as a whole, and what does this say about the disparity between various parts of each country? For example, if a single country has high amounts of food waste yet has a relatively high percentage of hunger, what can we say about the distribution of food within the country? Why is this the case?
 ## Possible data sets
 1. Food Balance Sheet. 
 The data set shows the pattern of a country’s food supply. The data shows the source of supply and utilization. Elements include production quantity, import quantity, export quantity, feed, loses...
@@ -35,3 +35,8 @@ Original data fetched from http://www.fao.org/faostat/en/#data/FBS
 *This visualization shows a map of the homicides internationally in 2008. In our project, we will use similar maps that show the where food is being produced globally.*
 ![Bar Graph](https://github.com/rongt2-1861545/INFO-201/blob/master/images/BarGraph.png)
 *This bar graph show allows the user to easily distinguish the inflation rates of grocery stores in different cities. In our project, we will use bar graphs to show a comparison of hunger/starvation rates in different countries.*
+
+## Team Work Commitments
+
+## References 
+1. https://www.usda.gov/foodwaste/faqs
