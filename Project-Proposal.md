@@ -4,7 +4,7 @@ Makenna Barton - bartonmj@uw.edu
 Jenny Rong - tianai.r.34289@gmail.com  
 Ryan Huang - ryanh42@uw.edu  
 
-Info-201: Technical Foundations of Informatics 
+Info-201: Technical Foundations of Informatics  
 The Information School  
 University of Washington  
 Autumn 2019
