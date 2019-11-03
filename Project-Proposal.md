@@ -1,4 +1,4 @@
-#**Project Mary: Across the Planet** 
+**Project Mary: Across the Planet** 
 --- 
 Makenna Barton - bartonmj@uw.edu  
 Jenny Rong - tianai.r.34289@gmail.com  
