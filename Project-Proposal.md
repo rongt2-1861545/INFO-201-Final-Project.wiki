@@ -32,7 +32,7 @@ Original data fetched from http://www.fao.org/faostat/en/#data/FBS
 
 ## Information Visualizations
 ![Heat Map Visualization](https://github.com/rongt2-1861545/INFO-201/blob/master/images/homicidesMap.png)
-*This visualization shows a heat map of the homicides internationally in 2008. In our project, we will use similar maps that show the where food is being produced globally.*
+*This visualization shows a heat map of the homicides internationally in 2008. In our project, we will use similar maps that show the where food is being produced globally.*  
 
 
 ![Bar Graph](https://github.com/rongt2-1861545/INFO-201/blob/master/images/BarGraph.png)
