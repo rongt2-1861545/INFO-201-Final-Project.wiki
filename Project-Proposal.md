@@ -28,6 +28,6 @@ We will attempt to find the root cause of the issue by analyzing various aspects
 
 ## Information Visualizations
 ![Map Visualization](https://github.com/rongt2-1861545/INFO-201/blob/master/images/homicidesMap.png)
-This visualization shows a map of the homicides internationally in 2008. In our project, we will use similar maps that show the where food is being produced globally.
+*This visualization shows a map of the homicides internationally in 2008. In our project, we will use similar maps that show the where food is being produced globally.*
 ![Bar Graph](https://github.com/rongt2-1861545/INFO-201/blob/master/images/BarGraph.png)
-This bar graph show allows the user to easily distinguish the inflation rates of grocery stores in different cities. In our project, we will use bar graphs to show a comparison of hunger/starvation rates in different countries.
+*This bar graph show allows the user to easily distinguish the inflation rates of grocery stores in different cities. In our project, we will use bar graphs to show a comparison of hunger/starvation rates in different countries.*
