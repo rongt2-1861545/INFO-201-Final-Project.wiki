@@ -47,7 +47,7 @@ This dataset contains data for 200 countries and more than 200 primary products.
 * Weekly Meeting Times: _Thursdays, 5:45 onwards, in addition to extra time as needed._
 * Your individual goal(s) for the project and your roles:    
     Ryan:  Coordinate team members as well as head coding in R. Address project prompts.      
-    Makenna:  
+    Makenna:  My goal is to find insights about the growing food waste problem and identify areas for growth. My role will be to consolidate and analyze the data sets.
     Jenny:  find data sets, coding in R, visualizing data with graphics.     
     Emran:   
 
