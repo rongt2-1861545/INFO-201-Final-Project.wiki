@@ -25,13 +25,13 @@ Autumn 2019
 ## Possible data sets
 1. Food Balance Sheet. 
 The data set shows the pattern of a country’s food supply and shows the source of supply and utilization. The data is organized by production quantity, import quantity, export quantity, feed, loses.
-> source: https://www.kaggle.com/cameronappel/food-balance-sheet-europe
+> source: https://www.kaggle.com/cameronappel/food-balance-sheet-europe 
 > Original data fetched from: http://www.fao.org/faostat/en/#data/FBS
 
 2. Data set from Global Food & Agriculture Statistics.
 This dataset contains data for 200 countries and more than 200 primary products. The data is organized by country names, product types, years, categories, and values with units.  
-source: https://www.kaggle.com/unitednations/global-food-agriculture-statistics
-Original data fetched from: http://www.fao.org/faostat/en/#data
+> source: https://www.kaggle.com/unitednations/global-food-agriculture-statistics 
+> Original data fetched from: http://www.fao.org/faostat/en/#data
 
 ## Information Visualizations
 ![Heat Map Visualization](https://github.com/rongt2-1861545/INFO-201/blob/master/images/homicidesMap.png)
