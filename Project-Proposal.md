@@ -48,7 +48,7 @@ This dataset contains data for 200 countries and more than 200 primary products.
 * Your individual goal(s) for the project and your roles:    
     Ryan:  Coordinate team members as well as head coding in R. Address project prompts.      
     Makenna:  
-    Jenny:  find data sets, coding in R, visualizing data with graphics. 
+    Jenny:  find data sets, coding in R, visualizing data with graphics.     
     Emran:   
 
 * Weekly Communication: Facebook Messenger 
