@@ -1,4 +1,4 @@
-**Food Production and Waste Across the Planet** 
+**Food Production and Waste Across the Planet**  
 Project: Mary
 --- 
 Makenna Barton - bartonmj@uw.edu  
