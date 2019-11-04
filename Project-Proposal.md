@@ -3,6 +3,7 @@
 Makenna Barton - bartonmj@uw.edu  
 Jenny Rong - tianai.r.34289@gmail.com  
 Ryan Huang - ryanh42@uw.edu  
+Emran Nuru    
 
 Info-201: Technical Foundations of Informatics  
 The Information School  
