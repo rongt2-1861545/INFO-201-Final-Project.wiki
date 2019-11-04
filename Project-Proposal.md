@@ -24,11 +24,14 @@ Autumn 2019
 * How does food waste relate to hunger in each country as a whole, and what does this say about the disparity between various parts of each country? For example, if a single country has high amounts of food waste yet has a relatively high percentage of hunger, what can we say about the distribution of food within the country? Why is this the case?
 ## Possible data sets
 1. Food Balance Sheet. 
-The data set shows the pattern of a country’s food supply. The data shows the source of supply and utilization. Elements include production quantity, import quantity, export quantity, feed, loses...
-https://www.kaggle.com/cameronappel/food-balance-sheet-europe
-Original data fetched from http://www.fao.org/faostat/en/#data/FBS
+The data set shows the pattern of a country’s food supply and shows the source of supply and utilization. The data is organized by production quantity, import quantity, export quantity, feed, loses...
+source: https://www.kaggle.com/cameronappel/food-balance-sheet-europe
+Original data fetched from: http://www.fao.org/faostat/en/#data/FBS
 
-2. NOT YET FOUND
+2. data set from Global Food & Agriculture Statistics.
+This dataset contains data for 200 countries and more than 200 primary products. The data is organized by country names, product types, years, categories, and values with units.  
+source: https://www.kaggle.com/unitednations/global-food-agriculture-statistics
+Original data fetched from: http://www.fao.org/faostat/en/#data
 
 ## Information Visualizations
 ![Heat Map Visualization](https://github.com/rongt2-1861545/INFO-201/blob/master/images/homicidesMap.png)
@@ -43,7 +46,7 @@ Original data fetched from http://www.fao.org/faostat/en/#data/FBS
 * Your individual goal(s) for the project and your roles:    
     Ryan:  Coordinate team members as well as head coding in R. Address project prompts.      
     Makenna:  
-    Jenny:  
+    Jenny:  find data sets, coding in R, visualizing data with graphics. 
     Emran:   
 
 * Weekly Communication: Facebook Messenger 
