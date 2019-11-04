@@ -1,6 +1,7 @@
 **Food Production and Waste Across the Planet**  
 --- 
 **Project: Mary**  
+
 Makenna Barton - bartonmj@uw.edu  
 Jenny Rong - tianai.r.34289@gmail.com  
 Ryan Huang - ryanh42@uw.edu  
