@@ -24,12 +24,13 @@ Autumn 2019
 * How does food waste relate to hunger in each country as a whole, and what does this say about the disparity between various parts of each country? For example, if a single country has high amounts of food waste yet has a relatively high percentage of hunger, what can we say about the distribution of food within the country? Why is this the case?
 ## Possible data sets
 1. Food Balance Sheet. 
-The data set shows the pattern of a country’s food supply and shows the source of supply and utilization. The data is organized by production quantity, import quantity, export quantity, feed, loses.
+The data set shows the pattern of a country’s food supply and shows the source of supply and utilization. 
+The features of the data including production quantity, import quantity, export quantity, feed, loses.
 > source: https://www.kaggle.com/cameronappel/food-balance-sheet-europe 
 > Original data fetched from: http://www.fao.org/faostat/en/#data/FBS
 
 2. Data set from Global Food & Agriculture Statistics.
-This dataset contains data for 200 countries and more than 200 primary products. The data is organized by country names, product types, years, categories, and values with units.  
+This dataset contains data for 200 countries and more than 200 primary products. The data is organized by country names, important features include product types, Area Harvested, yield, related values with units, the year of the data was collected, and then categories.  
 > source: https://www.kaggle.com/unitednations/global-food-agriculture-statistics 
 > Original data fetched from: http://www.fao.org/faostat/en/#data
 
