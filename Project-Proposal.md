@@ -1,6 +1,6 @@
 **The Effect of Importing and Exporting Food on Hunger Rates Globally**  
 --- 
-**Project: Mary**  
+**Project: Hungry**  
 
 Makenna Barton - bartonmj@uw.edu  
 Jenny Rong - tianai.r.34289@gmail.com  
