@@ -58,15 +58,16 @@ This dataset contains data for 200 countries and more than 200 primary products.
 ### Undernourishment dataset:
 |Variable Name|Description|Data Type|Measurement Type|
 |-------------|-----------|---------|----------------|
-|Entity|name of the country|String|..|
-|Year|years(from 2000 to 2016)|String|..|
-|Prevalence of undernourishment (% of population)|describes the percentage of polulation in the countries who are undernourishment|Double|Ratio|
+|Entity|name of each country(a total of 166 countries and regions)|String|Nominal|
+|Year|years(from 2000 to 2016)|String|Nominal|
+|Prevalence of undernourishment (% of population)|the percentage of polulation in the countries who are undernourishment(unit is %)|Double|Ratio|
+
 ### Export and Import dataset:
 |Variable Name|Description|Data Type|Measurement Type|
 |-------------|-----------|---------|----------------|
+|Area|name of the countries(a total of 166 countries and regions)|String|Nominal|
+|Element|defines whether the variable value is an import or export|String|Nornimal|
 |Value|value of the amount of import/export of the country in 2017, the unit is in 1000 $|Double|Radio|
-|Element|whether the value is an import or export|String|Nornimal|
-|Area|name of the countries|String|..|
 
 ## Appendix 2: Reflections
 * Makenna:
