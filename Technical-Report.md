@@ -58,6 +58,10 @@ This dataset contains data for 200 countries and more than 200 primary products.
 |Variable Name|Description|Data Type|Measurement Type|
 |-------------|-----------|---------|----------------|
 |Entity|name of the country|String|..|
+|Year|years(from 2000 to 2016)|String|..|
+|Prevalence of undernourishment (% of population)|the percentage of the prevalence of undernourishment|Double|..|
+
+
 
 ## Appendix 2: Reflections
 * Makenna:
