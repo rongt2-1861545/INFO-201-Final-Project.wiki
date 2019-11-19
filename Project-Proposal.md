@@ -1,4 +1,4 @@
-**Food Production and Waste Across the Planet**  
+**The Effect of Importing and Exporting Food on Hunger Rates Globally**  
 --- 
 **Project: Mary**  
 
@@ -24,7 +24,7 @@ Autumn 2019
 
 ## Research Questions
 * What is the interplay between importation/exportation and hunger statistics? Do countries with high export statistics have higher hunger statistics? If so, why is that the case — why not simply keep the food for consumption?  
-* How does food waste relate to hunger in each country as a whole, and what does this say about the disparity between various parts of each country? For example, if a single country has high amounts of food waste yet has a relatively high percentage of hunger, what can we say about the distribution of food within the country? Why is this the case?
+*
 ## Possible data sets
 1. Food Balance Sheet. 
 The data set shows the pattern of a country’s food supply and shows the source of supply and utilization. 
@@ -45,7 +45,29 @@ This dataset contains data for 200 countries and more than 200 primary products.
 ![Bar Graph](https://github.com/rongt2-1861545/INFO-201/blob/master/images/BarGraph.png)
 *This bar graph show allows the user to easily distinguish the inflation rates of grocery stores in different cities. In our project, we will use bar graphs to show a comparison of hunger/starvation rates in different countries.*
 
-## Team Work Commitments
+## Technical Description of Shiny Application
+> Describe how your shiny app is built. How did you load data? What libraries did you use? How did you organize your code? What questions will we be answering with statistical analysis/machine learning?
+
+## Conclusion
+>strengths and weaknesses of project, main lesson learned, future work someone could pursue after looking at our project.
+
+## References 
+1. https://www.usda.gov/foodwaste/faqs
+
+## Appendix 1: Data Dictionary
+Insert table
+
+## Appendix 2: Reflections
+* Makenna:
+* Ryan:
+* Jenny:
+* Emran:
+
+## Appendix 3: Use of Envisioning Cards
+
+
+
+### Team Work Commitments
 * Weekly Meeting Times: _Thursdays, 5:45 onwards, in addition to extra time as needed._
 * Your individual goal(s) for the project and your roles:    
     Ryan:  Coordinate team members as well as head coding in R. I will address project prompts and formalize the group's ideas and analyses.      
@@ -55,7 +77,3 @@ This dataset contains data for 200 countries and more than 200 primary products.
 
 * Weekly Communication: Facebook Messenger 
 * Feedback/Communication Challenges, as well as communication challenges and work breakdown will also be communicated across the Facebook Messenger
-
-
-## References 
-1. https://www.usda.gov/foodwaste/faqs
