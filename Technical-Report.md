@@ -65,8 +65,9 @@ This dataset contains data for 200 countries and more than 200 primary products.
 |Variable Name|Description|Data Type|Measurement Type|
 |-------------|-----------|---------|----------------|
 |Value|value of the import/export|Double|..|
-|Year|years(from 2000 to 2016)|String|..|
+|Year|years(2017)|String|Normnal|
 |Element|whether the value is an import or export|String|Nornimal|
+|Area|name of the countries|String|..|
 
 ## Appendix 2: Reflections
 * Makenna:
