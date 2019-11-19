@@ -64,7 +64,7 @@ This dataset contains data for 200 countries and more than 200 primary products.
 ### Export and Import dataset:
 |Variable Name|Description|Data Type|Measurement Type|
 |-------------|-----------|---------|----------------|
-|Value|value of the amount of import/export of the country in 2017, the unit is $|Double|Radio|
+|Value|value of the amount of import/export of the country in 2017, the unit is in 1000 $|Double|Radio|
 |Element|whether the value is an import or export|String|Nornimal|
 |Area|name of the countries|String|..|
 
