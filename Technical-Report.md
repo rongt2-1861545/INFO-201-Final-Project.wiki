@@ -57,7 +57,7 @@ This dataset contains data for 200 countries and more than 200 primary products.
 ## Appendix 1: Data Dictionary
 |Variable Name|Description|Data Type|Measurement Type|
 |-------------|-----------|---------|----------------|
-|Variable Name|Description|Data Type|Measurement Type|
+|Entity|name of the country|String|..|
 
 ## Appendix 2: Reflections
 * Makenna:
