@@ -55,7 +55,9 @@ This dataset contains data for 200 countries and more than 200 primary products.
 1. https://www.usda.gov/foodwaste/faqs
 
 ## Appendix 1: Data Dictionary
-Insert table
+|Variable Name|Description|Data Type|Measurement Type|
+|-------------|-----------|---------|----------------|
+|Variable Name|Description|Data Type|Measurement Type|
 
 ## Appendix 2: Reflections
 * Makenna:
