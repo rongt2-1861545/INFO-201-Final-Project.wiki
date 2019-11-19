@@ -55,13 +55,18 @@ This dataset contains data for 200 countries and more than 200 primary products.
 1. https://www.usda.gov/foodwaste/faqs
 
 ## Appendix 1: Data Dictionary
+### Undernourishment dataset:
 |Variable Name|Description|Data Type|Measurement Type|
 |-------------|-----------|---------|----------------|
 |Entity|name of the country|String|..|
 |Year|years(from 2000 to 2016)|String|..|
-|Prevalence of undernourishment (% of population)|the percentage of the prevalence of undernourishment|Double|..|
-
-
+|Prevalence of undernourishment (% of population)|the percentage of the prevalence of undernourishment|Double|Ratio|
+### Export and Import dataset:
+|Variable Name|Description|Data Type|Measurement Type|
+|-------------|-----------|---------|----------------|
+|Value|value of the import/export|Double|..|
+|Year|years(from 2000 to 2016)|String|..|
+|Element|whether the value is an import or export|String|Nornimal|
 
 ## Appendix 2: Reflections
 * Makenna:
