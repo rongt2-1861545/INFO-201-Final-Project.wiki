@@ -66,8 +66,8 @@ This dataset contains data for 200 countries and more than 200 primary products.
 |Variable Name|Description|Data Type|Measurement Type|
 |-------------|-----------|---------|----------------|
 |Area|name of the countries(a total of 166 countries and regions)|String|Nominal|
-|Element|defines whether the variable value is an import or export|String|Nornimal|
-|Value|value of the amount of import/export of the country in 2017, the unit is in 1000 $|Double|Radio|
+|Value|value of the amount money of import or export of the country in 2017, the unit is in 1000 $|Double|Radio|
+|Element|defines whether the value is for import or export|String|Nornimal|
 
 ## Appendix 2: Reflections
 * Makenna:
