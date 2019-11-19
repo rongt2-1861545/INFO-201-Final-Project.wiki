@@ -1,1 +1,1 @@
-# Welcome to the INFO-201 wiki!
+# Welcome to the Project: Hungry wiki!
