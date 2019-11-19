@@ -60,11 +60,11 @@ This dataset contains data for 200 countries and more than 200 primary products.
 |-------------|-----------|---------|----------------|
 |Entity|name of the country|String|..|
 |Year|years(from 2000 to 2016)|String|..|
-|Prevalence of undernourishment (% of population)|the percentage of the prevalence of undernourishment|Double|Ratio|
+|Prevalence of undernourishment (% of population)|describes the percentage of polulation in the countries who are undernourishment|Double|Ratio|
 ### Export and Import dataset:
 |Variable Name|Description|Data Type|Measurement Type|
 |-------------|-----------|---------|----------------|
-|Value|value of the import/export|Double|..|
+|Value|value of the amount of import/export of the country in 2017|Double|Radio|
 |Year|years(2017)|String|Normnal|
 |Element|whether the value is an import or export|String|Nornimal|
 |Area|name of the countries|String|..|
