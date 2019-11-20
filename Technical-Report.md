@@ -16,7 +16,7 @@ Autumn 2019
 #### Problem Situation
 >Human malnutrition — defined as dietary energy consumption that falls under a certain threshold[1] — and hunger are issues that are prevalent even today. By nature of this human problem, all humans are direct stakeholders in this issue: should food supply run short, people will starve. This also means that the whole of humanity is indirect stakeholders as well, with aligning values. Without proper nutrition and hunger, people cannot begin to focus on more intellectual pursuits that involve the advancement of society, instead of focusing their efforts on self-survival — akin to how society was able to progress in leaps and bounds once humans moved from hunter-gatherers to the technology of agriculture. As previously implied, hunger is an issue that can affect anyone. We believe that it should not be contentious to state that any individual person should have access to food (though that is not to say that this food should be free). 
 
-Obviously, much work has been done in the area of providing people with access to readily-available food (we define ‘access’ to food as physical proximity to foodstuffs, disregarding economic availability). As countries modernize and become more advanced, the issue of food production is trivialized. Supermarkets and food banks pop up, and the arduous process of farming and cultivating foodstuffs is then outsourced to companies and their farmers. Beyond this, we cannot claim we have a solution to world hunger. We certainly believe that access to food should be a fundamental human right — however, proposing such a solution is unrealistically ambitious and out of the scope of our project. What we can do, though, is analyze data on hunger and perhaps draw conclusions that may lend us insights and perspectives on how other, more cable entities may address this problem.
+>Obviously, much work has been done in the area of providing people with access to readily-available food (we define ‘access’ to food as physical proximity to foodstuffs, disregarding economic availability). As countries modernize and become more advanced, the issue of food production is trivialized. Supermarkets and food banks pop up, and the arduous process of farming and cultivating foodstuffs is then outsourced to companies and their farmers. Beyond this, we cannot claim we have a solution to world hunger. We certainly believe that access to food should be a fundamental human right — however, proposing such a solution is unrealistically ambitious and out of the scope of our project. What we can do, though, is analyze data on hunger and perhaps draw conclusions that may lend us insights and perspectives on how other, more cable entities may address this problem.
 
 #### What is the problem?
 >The issue is that there are still individuals today — even in developed countries — that do not have access to sufficient amounts of foodstuffs and as a result go hungry. This is not attributed to one single cause worldwide (or even country-wide), but rather a host of societal, economical, and discriminatory reasons. It is, again, out of our scope to pinpoint and detail all of these reasons, as well as to draw correspondences between countries that go hungry and specific reasons why.
@@ -33,17 +33,17 @@ Obviously, much work has been done in the area of providing people with access t
 
 
 ## Data Sets
-*Import and export dataset:* 
+*Import and export dataset:*  
 http://www.fao.org/faostat/en/#data/TI
 Created by the Food and Agriculture Organization of the United Nations (FAO), this trade database includes observations as countries with the following variables: year, export quantity, export value, import quantity and import value (all of the foodstuffs). The trade database includes all food and agricultural products imported/exported annually by all the countries in the world.
 
-This dataset was accessed from the FAO website from the link above. It is approximately 650 observations. This dataset is great for a short span of time (the entries are from 2017), but will not be very indicative of the past.
+This dataset was accessed from the FAO website from the link above. It is approximately 650 observations. This dataset is great for a short span of time (the entries are from 2017), but will not be very indicative of the past.  
 
-*Undernourished by country dataset:* https://ourworldindata.org/grapher/prevalence-of-undernourishment
+*Undernourished by country dataset:*   https://ourworldindata.org/grapher/prevalence-of-undernourishment
 This dataset measures the share of the population that has a caloric intake which is
 insufficient to meet the minimum energy requirements necessary for a given individual. Countries with undernourishment under 2.5% are automatically given a value of 2.5%. This may be a weakness — hypothetically, a stellar country where no one is undernourished will still have a 2.5% undernourishment rate — small, but noticeable nonetheless.
 
-*Global number of people who are undernourished:* https://ourworldindata.org/grapher/global-population-defined-as-undernourished?time=1991..2017
+*Global number of people who are undernourished:*   https://ourworldindata.org/grapher/global-population-defined-as-undernourished?time=1991..2017
 Gathered by ourworldindata, this dataset details the total number of people who are defined as undernourished in the world. An individual is considered to be undernourished when dietary energy consumption is less than a pre-determined threshold. This threshold is country-specific and is measured in terms of the number of kilocalories required to conduct sedentary or light activities. A weakness of this data is that the definition of how many kilocalories are required per person are needed per day may be off. For example, perhaps individuals burn more calories in the heat and temperature of a country was not considered in the data.
 
 
