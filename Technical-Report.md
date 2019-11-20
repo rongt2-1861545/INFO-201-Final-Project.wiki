@@ -39,16 +39,18 @@ Created by the Food and Agriculture Organization of the United Nations (FAO), th
 
 This dataset was accessed from the FAO website from the link above. It is approximately 650 observations. This dataset is great for a short span of time (the entries are from 2017), but will not be very indicative of the past.  
 
-*Undernourished by country dataset:*   https://ourworldindata.org/grapher/prevalence-of-undernourishment
+*Undernourished by country dataset:*  
+https://ourworldindata.org/grapher/prevalence-of-undernourishment
 This dataset measures the share of the population that has a caloric intake which is
 insufficient to meet the minimum energy requirements necessary for a given individual. Countries with undernourishment under 2.5% are automatically given a value of 2.5%. This may be a weakness — hypothetically, a stellar country where no one is undernourished will still have a 2.5% undernourishment rate — small, but noticeable nonetheless.
 
-*Global number of people who are undernourished:*   https://ourworldindata.org/grapher/global-population-defined-as-undernourished?time=1991..2017
+*Global number of people who are undernourished:*   
+https://ourworldindata.org/grapher/global-population-defined-as-undernourished?time=1991..2017
 Gathered by ourworldindata, this dataset details the total number of people who are defined as undernourished in the world. An individual is considered to be undernourished when dietary energy consumption is less than a pre-determined threshold. This threshold is country-specific and is measured in terms of the number of kilocalories required to conduct sedentary or light activities. A weakness of this data is that the definition of how many kilocalories are required per person are needed per day may be off. For example, perhaps individuals burn more calories in the heat and temperature of a country was not considered in the data.
 
 
 ## Information Visualizations
-With our research questions in consideration, we created four data visualizations:
+With our research questions in consideration, we created/are creating four data visualizations:
 
 *Visualization 1:* World line chart of hunger over time.
 We first want to begin setting the stage with why our project is useful and pertinent. Showing the statistics on just how many people still go hungry in the current day will bring a sense of perspective to those who are not necessarily exposed to hunger in their daily lives.
@@ -59,18 +61,30 @@ A line chart is the best representation for this because we are displaying one v
 We then want to elaborate further on our first graph, displaying hunger statistics of countries across the globe. We do this to move the user from a worldwide perspective to a country-by-country perspective. We can then also see that there is significant inequality in the percentages of people that go hungry per country. We can also begin to see regional patterns.
 
 We chose a heatmap because it most easily allows users to discern the differences between countries with a color gradient. In addition, the things we are comparing, countries, are the key elements of a map and therefore fit.
-*Visualization 3:* Not yet decided. (formatting is unstructured)
+*Visualization 3:* Not yet decided. We want to compare import/exports against hunger statistics for each country. We are most likely going to use something like a bar plot where each country has a bar for import/export ratio and hunger along the x axis, though we do not yet know how we are going to normalize hunger index numbers with import/export ratio numbers.  
 *Visualization 4:* Not yet decided (formatting is unstructured)
 
 
 ## Technical Description of Shiny Application
-> Describe how your shiny app is built. How did you load data? What libraries did you use? How did you organize your code? What questions will we be answering with statistical analysis/machine learning?
+> Our Shiny application is not yet finished, but thus far we are loading in data through CSVs and wrangling data with dplyr. We are using ggplot2 to graph our data as well. We are organizing our code in our git repo by segmenting categories of our project (for example, the CSVs are all in a “data” folder).  
 
 ## Conclusion
->strengths and weaknesses of project, main lesson learned, future work someone could pursue after looking at our project.
+Strengths: 
+* Multiple datasets help ensure the accuracy of data
+Weaknesses:
+* Malnutrition and hunger are slightly different. We are conflating the two for simplicity, however.
+Lessons learned:
+* We found groupwork to be most effective when everyone was working together in person.
+* Setting concrete goals for individuals (such as assigning one data visualization to each person) was the easiest way to get work done.
+Future work: 
+* Countries are huge, and different regions within each country may differ in hunger rates. Different regions could be instead analyzed.
+* Hunger and malnutrition could be separated into two distinct definitions, and then the data could be analyzed and compared to see the differences between hunger and malnutrition.
+
 
 ## References 
-1. https://www.usda.gov/foodwaste/faqs
+[1] https://ourworldindata.org
+[2] http://www.fao.org/faostat/en/#data/FBS 
+[3] https://www.usda.gov/foodwaste/faqs
 
 ## Appendix 1: Data Dictionary
 ### Undernourishment dataset:
@@ -93,8 +107,10 @@ We chose a heatmap because it most easily allows users to discern the difference
 * Jenny:
 * Emran:
 
-## Appendix 3: Use of Envisioning Cards
+Cannot be properly done yet. Project is not finished. Thus far, however, we have learned to break up work into tangible bits for each person to work on. We have also observed that working together in person is much more effective than working remotely.
 
+## Appendix 3: Use of Envisioning Cards
+Thus far, we have used envisioning cards to consider our datasets (for example, the long now card made us think about the time period our cards were dealing with). We also considered who made our datasets, and if the data gathered is excluding anybody who chose not to participate in whatever surveying methods used.
 
 
 ### Team Work Commitments
