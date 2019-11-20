@@ -14,36 +14,54 @@ Autumn 2019
 
 ## Introduction
 #### Problem Situation
->Essentially all of the human population is affected by this issue — we all consume food, and shortages and excesses seem to be common, especially in societies where food is readily available for purchase. This is because the scope of our problem is worldwide. We believe that access to healthy food as a fundamental human right should not be a contentious issue. However, a solution to such a problem would require large-scale policy changes and cooperation from many countries at once.
+>Human malnutrition — defined as dietary energy consumption that falls under a certain threshold[1] — and hunger are issues that are prevalent even today. By nature of this human problem, all humans are direct stakeholders in this issue: should food supply run short, people will starve. This also means that the whole of humanity is indirect stakeholders as well, with aligning values. Without proper nutrition and hunger, people cannot begin to focus on more intellectual pursuits that involve the advancement of society, instead of focusing their efforts on self-survival — akin to how society was able to progress in leaps and bounds once humans moved from hunter-gatherers to the technology of agriculture. As previously implied, hunger is an issue that can affect anyone. We believe that it should not be contentious to state that any individual person should have access to food (though that is not to say that this food should be free). 
+
+Obviously, much work has been done in the area of providing people with access to readily-available food (we define ‘access’ to food as physical proximity to foodstuffs, disregarding economic availability). As countries modernize and become more advanced, the issue of food production is trivialized. Supermarkets and food banks pop up, and the arduous process of farming and cultivating foodstuffs is then outsourced to companies and their farmers. Beyond this, we cannot claim we have a solution to world hunger. We certainly believe that access to food should be a fundamental human right — however, proposing such a solution is unrealistically ambitious and out of the scope of our project. What we can do, though, is analyze data on hunger and perhaps draw conclusions that may lend us insights and perspectives on how other, more cable entities may address this problem.
+
 #### What is the problem?
->In many parts of the world, people do not have access to readily-available food and go hungry. Yet, some countries as a whole face the opposite issue in which food is gone to waste. (note to self: addressing countries as a whole entity.) For example, in America, a staggering 30-40% of food — hundreds of billions of pounds per year — is wasted, which could instead be used to feed those in need (USDA). 
+>The issue is that there are still individuals today — even in developed countries — that do not have access to sufficient amounts of foodstuffs and as a result go hungry. This is not attributed to one single cause worldwide (or even country-wide), but rather a host of societal, economical, and discriminatory reasons. It is, again, out of our scope to pinpoint and detail all of these reasons, as well as to draw correspondences between countries that go hungry and specific reasons why.
 #### Why does it matter?
->Access to food is a fundamental human right. Many people, however, do not have readily-available food at hand — but this problem is preventable. We believe that negligence plays a large role in the problem. When food waste is occuring in tandem with hunger, especially in the same country, a solution must exist to remedy the fact that there is extra, unwanted food that is not going to where it is most needed.
+>As previously mentioned, we believe that no human should go hungry due to a lack of access to food. All of humanity takes stock in ensuring this — individuals that need to focus on where their next meal is coming are less likely to confer a benefit toward the advancement of society, in an academic sense. Therefore, ensuring that individuals have proper access to foodstuffs may result in a greater total intellectual workforce working toward advancing humanity. Obviously, such advancement in society is generally considered to better quality of life.
+
 #### How it will be addressed?
->We will attempt to find the root cause of the issue by analyzing various aspects of the data such as food importation and exportation and hunger/waste statistics. We will then determine how these data interact with one another — for example, we may notice that a country with high food exports still has many individuals who starve — and will take note of correlations and draw conclusions based on our observations. Depending on the conclusions drawn, we may be able to propose solutions that address at least part of the problem.
+>We cannot claim to be capable of directly solving world hunger and malnutrition, as stated above in the problem situation. Our analyses, however, may reveal trends or patterns that may be more subtle. Using data from comprehensive and reliable datasets such as those from the Food and Agriculture Organization of the United Nations[2], we can create aggregate data: for example, we have created a world heatmap based on malnutrition statistics for each country. We plan on using various data visualizations — some of which interactive — that allows for easy comparison of data between countries and between time. Some examples beyond maps would be line plots across time or bar plots where each bar is a country. Such visualizations are intended to be decipherable by those who are not well-versed in data representations, since our audience is the general populace, including politicians and lawmakers.
 
 ## Research Questions
-* What is the interplay between importation/exportation and hunger statistics? Do countries with high export statistics have higher hunger statistics? If so, why is that the case — why not simply keep the food for consumption?  
-*
-## Possible data sets
-1. Food Balance Sheet. 
-The data set shows the pattern of a country’s food supply and shows the source of supply and utilization. 
-The features of the data including production quantity, import quantity, export quantity, feed, loses.
-> source: https://www.kaggle.com/cameronappel/food-balance-sheet-europe 
-> Original data fetched from: http://www.fao.org/faostat/en/#data/FBS
+* What is the interplay between importation/exportation and hunger statistics? Is there a correlation between importation, exportation, and hunger?
 
-2. Data set from Global Food & Agriculture Statistics.
-This dataset contains data for 200 countries and more than 200 primary products. The data is organized by country names, important features include product types, Area Harvested, yield, related values with units, the year of the data was collected, and then categories.  
-> source: https://www.kaggle.com/unitednations/global-food-agriculture-statistics 
-> Original data fetched from: http://www.fao.org/faostat/en/#data
+* Which countries tend to have the highest rate of hunger and malnutrition? Is there anything in the data that indicates why this is the case? 
+
+
+## Data Sets
+*Import and export dataset:* 
+http://www.fao.org/faostat/en/#data/TI
+Created by the Food and Agriculture Organization of the United Nations (FAO), this trade database includes observations as countries with the following variables: year, export quantity, export value, import quantity and import value (all of the foodstuffs). The trade database includes all food and agricultural products imported/exported annually by all the countries in the world.
+
+This dataset was accessed from the FAO website from the link above. It is approximately 650 observations. This dataset is great for a short span of time (the entries are from 2017), but will not be very indicative of the past.
+
+*Undernourished by country dataset:* https://ourworldindata.org/grapher/prevalence-of-undernourishment
+This dataset measures the share of the population that has a caloric intake which is
+insufficient to meet the minimum energy requirements necessary for a given individual. Countries with undernourishment under 2.5% are automatically given a value of 2.5%. This may be a weakness — hypothetically, a stellar country where no one is undernourished will still have a 2.5% undernourishment rate — small, but noticeable nonetheless.
+
+*Global number of people who are undernourished:* https://ourworldindata.org/grapher/global-population-defined-as-undernourished?time=1991..2017
+Gathered by ourworldindata, this dataset details the total number of people who are defined as undernourished in the world. An individual is considered to be undernourished when dietary energy consumption is less than a pre-determined threshold. This threshold is country-specific and is measured in terms of the number of kilocalories required to conduct sedentary or light activities. A weakness of this data is that the definition of how many kilocalories are required per person are needed per day may be off. For example, perhaps individuals burn more calories in the heat and temperature of a country was not considered in the data.
+
 
 ## Information Visualizations
-![Heat Map Visualization](https://github.com/rongt2-1861545/INFO-201/blob/master/images/homicidesMap.png)
-*This visualization shows a heat map of the homicides internationally in 2008. In our project, we will use similar maps that show the where food is being produced globally.*  
+With our research questions in consideration, we created four data visualizations:
 
+*Visualization 1:* World line chart of hunger over time.
+We first want to begin setting the stage with why our project is useful and pertinent. Showing the statistics on just how many people still go hungry in the current day will bring a sense of perspective to those who are not necessarily exposed to hunger in their daily lives.
 
-![Bar Graph](https://github.com/rongt2-1861545/INFO-201/blob/master/images/BarGraph.png)
-*This bar graph show allows the user to easily distinguish the inflation rates of grocery stores in different cities. In our project, we will use bar graphs to show a comparison of hunger/starvation rates in different countries.*
+A line chart is the best representation for this because we are displaying one variable over time, and the slopes of lines connecting two years allow us to easily determine whether the trend is increasing or decreasing, and by how much.
+
+*Visualization 2:* World heatmap of hunger by countries.
+We then want to elaborate further on our first graph, displaying hunger statistics of countries across the globe. We do this to move the user from a worldwide perspective to a country-by-country perspective. We can then also see that there is significant inequality in the percentages of people that go hungry per country. We can also begin to see regional patterns.
+
+We chose a heatmap because it most easily allows users to discern the differences between countries with a color gradient. In addition, the things we are comparing, countries, are the key elements of a map and therefore fit.
+*Visualization 3:* Not yet decided. (formatting is unstructured)
+*Visualization 4:* Not yet decided (formatting is unstructured)
+
 
 ## Technical Description of Shiny Application
 > Describe how your shiny app is built. How did you load data? What libraries did you use? How did you organize your code? What questions will we be answering with statistical analysis/machine learning?
