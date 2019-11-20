@@ -70,21 +70,21 @@ We chose a heatmap because it most easily allows users to discern the difference
 
 ## Conclusion
 Strengths: 
-* Multiple datasets help ensure the accuracy of data
+* Multiple datasets help ensure the accuracy of data  
 Weaknesses:
 * Malnutrition and hunger are slightly different. We are conflating the two for simplicity, however.
-Lessons learned:
+Lessons learned:  
 * We found groupwork to be most effective when everyone was working together in person.
 * Setting concrete goals for individuals (such as assigning one data visualization to each person) was the easiest way to get work done.
-Future work: 
+Future work:   
 * Countries are huge, and different regions within each country may differ in hunger rates. Different regions could be instead analyzed.
 * Hunger and malnutrition could be separated into two distinct definitions, and then the data could be analyzed and compared to see the differences between hunger and malnutrition.
 
 
 ## References 
-[1] https://ourworldindata.org
-[2] http://www.fao.org/faostat/en/#data/FBS 
-[3] https://www.usda.gov/foodwaste/faqs
+[1] https://ourworldindata.org  
+[2] http://www.fao.org/faostat/en/#data/FBS  
+[3] https://www.usda.gov/foodwaste/faqs  
 
 ## Appendix 1: Data Dictionary
 ### Undernourishment dataset:
