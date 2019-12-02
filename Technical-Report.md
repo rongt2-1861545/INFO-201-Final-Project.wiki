@@ -57,11 +57,14 @@ We first want to begin setting the stage with why our project is useful and pert
 
 A line chart is the best representation for this because we are displaying one variable over time, and the slopes of lines connecting two years allow us to easily determine whether the trend is increasing or decreasing, and by how much.
 
-*Visualization 2:* World heatmap of hunger by countries.
-We then want to elaborate further on our first graph, displaying hunger statistics of countries across the globe. We do this to move the user from a worldwide perspective to a country-by-country perspective. We can then also see that there is significant inequality in the percentages of people that go hungry per country. We can also begin to see regional patterns.
+*Visualization 2:* Interactive World heatmap of hunger by countries.
+We then want to elaborate further on our first graph, displaying hunger statistics of countries across the globe. We do this to move the user from a worldwide perspective to a country-by-country perspective. We can then also see that there is significant inequality in the percentages of people that go hungry per country. We can also begin to see regional patterns. This visualization has interactive features, including a slider to select a specific year as well as pop-up boxes when the map is hovered over that report the country name and its undernourishment percentage for the given year.
 
 We chose a heatmap because it most easily allows users to discern the differences between countries with a color gradient. In addition, the things we are comparing, countries, are the key elements of a map and therefore fit.
-*Visualization 3:* Not yet decided. We want to compare import/exports against hunger statistics for each country. We are most likely going to use something like a bar plot where each country has a bar for import/export ratio and hunger along the x axis, though we do not yet know how we are going to normalize hunger index numbers with import/export ratio numbers.  
+
+*Visualization 3:* Interactive Heatmap of exports by country in 2017.
+We are showing the exports for each country to contrast against visualization 2. This heatmap will offer interactivity, when you hover over the map, pop-up boxes will appear with the country name and the value of exports for 2017.
+
 *Visualization 4:* Not yet decided (formatting is unstructured)
 
 
@@ -71,10 +74,11 @@ We chose a heatmap because it most easily allows users to discern the difference
 ## Conclusion
 Strengths: 
 * Multiple datasets help ensure the accuracy of data  
+
 Weaknesses:
 * Malnutrition and hunger are slightly different. We are conflating the two for simplicity, however.
 Lessons learned:  
-* We found groupwork to be most effective when everyone was working together in person.
+* We found group work to be most effective when everyone was working together in person.
 * Setting concrete goals for individuals (such as assigning one data visualization to each person) was the easiest way to get work done.
 Future work:   
 * Countries are huge, and different regions within each country may differ in hunger rates. Different regions could be instead analyzed.
