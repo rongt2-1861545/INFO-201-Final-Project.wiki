@@ -52,22 +52,22 @@ Gathered by ourworldindata, this dataset details the total number of people who 
 ## Information Visualizations
 With our research questions in consideration, we created four data visualizations:
 
-Visualization 1: World line chart of hunger over time.
+*Visualization 1: World line chart of hunger over time.*
 We first want to begin setting the stage with why our project is useful and pertinent. Showing the statistics on just how many people still go hungry in the current day will bring a sense of perspective to those who are not necessarily exposed to hunger in their daily lives.
 
 A line chart is the best representation for this because we are displaying one variable over time, and the slopes of lines connecting two years allow us to easily determine whether the trend is increasing or decreasing, and by how much.
 
-Visualization 2: World heatmap of hunger by countries.
+*Visualization 2: World heatmap of hunger by countries.*
 We then want to elaborate further on our first graph, displaying hunger statistics of countries across the globe. We do this to move the user from a worldwide perspective to a country-by-country perspective. We can then also see that there is significant inequality in the percentages of people that go hungry per country. We can also begin to see regional patterns.
 
 We chose a heatmap because it most easily allows users to discern the differences between countries with a color gradient. In addition, the things we are comparing, countries, are the key elements of a map and therefore fit.
 
-Visualization 3: World heatmap of exports by countries
+*Visualization 3: World heatmap of exports by countries.*
 With the previous graph in mind, we want to see if there is any discernible relationship between exports and hunger. We hypothesize that there is at least some correlation, and thus we want to create a logical flow building to our final graph (which we plan to use to answer our final research question).
 
 We chose a heatmap once again so that it is easy to compare to the second visualization, which is also a heatmap. As with before, this allows users to easily and quickly discern the differences between countries.
 
-Visualization 4:  Food Success Value per Country
+*Visualization 4:  Food Success Value per Country.*
 Following our first research question, we wanted to see if there was a way we could create a metric to overall determine success in a country in both the realms of low undernourishment rates and relatively high exports compared to imports. We assume that a relatively high export to import percentage means that a country is able to feed its general population while also exporting surplus. 
 
 We then calculated a food success value (which is defined as percentage of total export over percent undernourishment) — see the Shiny app for more info — to then estimate the success of each country. 
