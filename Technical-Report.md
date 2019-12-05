@@ -69,7 +69,7 @@ We are showing the exports for each country to contrast against visualization 2.
 
 
 ## Technical Description of Shiny Application
-> Our Shiny application is not yet finished, but thus far we are loading in data through CSVs and wrangling data with dplyr. We are using ggplot2 to graph our data as well. We are organizing our code in our git repo by segmenting categories of our project (for example, the CSVs are all in a “data” folder).  
+> Our Shiny application consists of 4 pages, starting with our most broad data, narrowing to our final analysis. The first page introduces the topic and shows a graph of the global number of people that are undernourished. We then focus our analysis on the undernourishment rates by country as well as their exports on the next page. We end by creating a “food success” metric and compare that metric for each country, organized by region. All our data came from online data sources/banks and we loaded it in through csv files. For our analysis, we mainly used dplyr to wrangle the data paired with the ‘countrycode’ library to help combine our different datasets by country. We also used plotly, ggplot, and ggmap to create our visualizations. We organized our code into 3 files, an analysis.R file where we did all the data wrangling and visualization building, and ui.R, server.R files that controlled the function of our Shiny app. We made a separate data folder to hold all of our csv files. One of our visualizations takes in input from the ui and sends it to the server to produce new output, giving our users the ability to see the data over time. 
 
 ## Conclusion
 Strengths: 
