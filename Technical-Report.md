@@ -87,7 +87,8 @@ Future work:
 
 Answers to our Research Questions:
 * The regions in which undernourishment and hunger rates are high are correlated to regions that have low importation/ exportation (food). For example, the continent of Africa shows very high rates of undernourishment but low importation/ exportation and the continent of North America shows really low rates of undernourishment and high rates of importation/ exportation.
-*Some of the countries that have the highest rates of hunger and malnutrition are Afghanistan (30.3%), Yemen (34.4%)  and most countries in Africa- countries such as Zimbabwe (46.6%), Central African Republic (61.8%), and Madagascar (43.1%). These countries have high rates of malnutrition and hunger due to low rates of importation/ exportation of food. From the graph above, it is evident that these variables directly correlate.
+
+* Some of the countries that have the highest rates of hunger and malnutrition are Afghanistan (30.3%), Yemen (34.4%)  and most countries in Africa- countries such as Zimbabwe (46.6%), Central African Republic (61.8%), and Madagascar (43.1%). These countries have high rates of malnutrition and hunger due to low rates of importation/ exportation of food. From the graph above, it is evident that these variables directly correlate.
 
 
 ## References 
