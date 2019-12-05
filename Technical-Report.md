@@ -1,4 +1,4 @@
-**The Effect of Importing and Exporting Food on Hunger Rates Globally**  
+**Interplay Between Food Importation/Exportation and Hunger Statistics Around the Planet**  
 --- 
 **Project: Hungry**  
 
