@@ -65,7 +65,8 @@ We chose a heatmap because it most easily allows users to discern the difference
 *Visualization 3:* Interactive Heatmap of exports by country in 2017.
 We are showing the exports for each country to contrast against visualization 2. This heatmap will offer interactivity, when you hover over the map, pop-up boxes will appear with the country name and the value of exports for 2017.
 
-*Visualization 4:* Not yet decided (formatting is unstructured)
+*Visualization 4:* Bar Graph comparing the "Food Success" of each country
+This graph will show the food success value for each country. The data will be organized by region and the graph will have interactive features, allowing the user to isolate a given region. The graph will also have pop-up boxes that appear with the country name, region, and food success value when hovered over.
 
 
 ## Technical Description of Shiny Application
@@ -83,6 +84,10 @@ Lessons learned:
 Future work:   
 * Countries are huge, and different regions within each country may differ in hunger rates. Different regions could be instead analyzed.
 * Hunger and malnutrition could be separated into two distinct definitions, and then the data could be analyzed and compared to see the differences between hunger and malnutrition.
+
+Answers to our Research Questions:
+* The regions in which undernourishment and hunger rates are high are correlated to regions that have low importation/ exportation (food). For example, the continent of Africa shows very high rates of undernourishment but low importation/ exportation and the continent of North America shows really low rates of undernourishment and high rates of importation/ exportation.
+*Some of the countries that have the highest rates of hunger and malnutrition are Afghanistan (30.3%), Yemen (34.4%)  and most countries in Africa- countries such as Zimbabwe (46.6%), Central African Republic (61.8%), and Madagascar (43.1%). These countries have high rates of malnutrition and hunger due to low rates of importation/ exportation of food. From the graph above, it is evident that these variables directly correlate.
 
 
 ## References 
