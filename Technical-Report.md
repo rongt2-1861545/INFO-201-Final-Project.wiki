@@ -50,45 +50,55 @@ Gathered by ourworldindata, this dataset details the total number of people who 
 
 
 ## Information Visualizations
-With our research questions in consideration, we created/are creating four data visualizations:
+With our research questions in consideration, we created four data visualizations:
 
-*Visualization 1:* World line chart of hunger over time.
+Visualization 1: World line chart of hunger over time.
 We first want to begin setting the stage with why our project is useful and pertinent. Showing the statistics on just how many people still go hungry in the current day will bring a sense of perspective to those who are not necessarily exposed to hunger in their daily lives.
 
 A line chart is the best representation for this because we are displaying one variable over time, and the slopes of lines connecting two years allow us to easily determine whether the trend is increasing or decreasing, and by how much.
 
-*Visualization 2:* Interactive World heatmap of hunger by countries.
-We then want to elaborate further on our first graph, displaying hunger statistics of countries across the globe. We do this to move the user from a worldwide perspective to a country-by-country perspective. We can then also see that there is significant inequality in the percentages of people that go hungry per country. We can also begin to see regional patterns. This visualization has interactive features, including a slider to select a specific year as well as pop-up boxes when the map is hovered over that report the country name and its undernourishment percentage for the given year.
+Visualization 2: World heatmap of hunger by countries.
+We then want to elaborate further on our first graph, displaying hunger statistics of countries across the globe. We do this to move the user from a worldwide perspective to a country-by-country perspective. We can then also see that there is significant inequality in the percentages of people that go hungry per country. We can also begin to see regional patterns.
 
 We chose a heatmap because it most easily allows users to discern the differences between countries with a color gradient. In addition, the things we are comparing, countries, are the key elements of a map and therefore fit.
 
-*Visualization 3:* Interactive Heatmap of exports by country in 2017.
-We are showing the exports for each country to contrast against visualization 2. This heatmap will offer interactivity, when you hover over the map, pop-up boxes will appear with the country name and the value of exports for 2017.
+Visualization 3: World heatmap of exports by countries
+With the previous graph in mind, we want to see if there is any discernible relationship between exports and hunger. We hypothesize that there is at least some correlation, and thus we want to create a logical flow building to our final graph (which we plan to use to answer our final research question).
 
-*Visualization 4:* Bar Graph comparing the "Food Success" of each country
-This graph will show the food success value for each country. The data will be organized by region and the graph will have interactive features, allowing the user to isolate a given region. The graph will also have pop-up boxes that appear with the country name, region, and food success value when hovered over.
+We chose a heatmap once again so that it is easy to compare to the second visualization, which is also a heatmap. As with before, this allows users to easily and quickly discern the differences between countries.
+
+Visualization 4:  Food Success Value per Country
+Following our first research question, we wanted to see if there was a way we could create a metric to overall determine success in a country in both the realms of low undernourishment rates and relatively high exports compared to imports. We assume that a relatively high export to import percentage means that a country is able to feed its general population while also exporting surplus. 
+
+We then calculated a food success value (which is defined as percentage of total export over percent undernourishment) — see the Shiny app for more info — to then estimate the success of each country. 
 
 
 ## Technical Description of Shiny Application
 > Our Shiny application consists of 4 pages, starting with our most broad data, narrowing to our final analysis. The first page introduces the topic and shows a graph of the global number of people that are undernourished. We then focus our analysis on the undernourishment rates by country as well as their exports on the next page. We end by creating a “food success” metric and compare that metric for each country, organized by region. All our data came from online data sources/banks and we loaded it in through csv files. For our analysis, we mainly used dplyr to wrangle the data paired with the ‘countrycode’ library to help combine our different datasets by country. We also used plotly, ggplot, and ggmap to create our visualizations. We organized our code into 3 files, an analysis.R file where we did all the data wrangling and visualization building, and ui.R, server.R files that controlled the function of our Shiny app. We made a separate data folder to hold all of our csv files. One of our visualizations takes in input from the ui and sends it to the server to produce new output, giving our users the ability to see the data over time. 
 
 ## Conclusion
-Strengths: 
-* Multiple datasets help ensure the accuracy of data  
+Note: we are making the assumption that imports are necessary for nourishment. The food success value may break down in cases where goods not necessary for nourishment are imported at an abnormally high rate. For example: suppose Angola, a country with a low calculated food success value, has a culture in which luxury food items, such as truffles, are a key part of tradition. As a result, Angola would import a high amount of truffles — a food item that is definitely not necessary for nourishment. Without this expensive import, Angola’s percentage share of exports may be considerably higher and, in turn, it’s food success value may be higher. However, it is not feasible for us to catalogue exactly how many of each food product a country has imported, so our assumption that all imported food is necessary to survival will suffice. For the most part, we consider the data to be accurate upon considering a second assumption: countries will probably not start importing luxury food goods until they are wealthy enough, at which point undernourishment will already be low and the country will most likely be exporting many goods.
 
+Strengths: 
+Multiple datasets help ensure the accuracy of data.
+Extensive datasets from credible sources allowed us to work with nuances in data.
+Discussion and differing ideas allowed us to find the best 
 Weaknesses:
-* Malnutrition and hunger are slightly different. We are conflating the two for simplicity, however.
-Lessons learned:  
-* We found group work to be most effective when everyone was working together in person.
-* Setting concrete goals for individuals (such as assigning one data visualization to each person) was the easiest way to get work done.
-Future work:   
-* Countries are huge, and different regions within each country may differ in hunger rates. Different regions could be instead analyzed.
-* Hunger and malnutrition could be separated into two distinct definitions, and then the data could be analyzed and compared to see the differences between hunger and malnutrition.
+Malnutrition and hunger are slightly different. We are conflating the two for simplicity, however.
+As previously mentioned, we are making the assumption that food imports are necessary for nourishment.
+Lessons learned:
+We found groupwork to be most effective when everyone was working together in person.
+Setting concrete goals for individuals (such as assigning one data visualization to each person) was the easiest way to get work done.
+Future work: 
+Countries are huge, and different regions within each country may differ in hunger rates. Different regions could be instead analyzed.
+Hunger and malnutrition could be separated into two distinct definitions, and then the data could be analyzed and compared to see the differences between hunger and malnutrition.
+There could be extensive work done into the type of food product imported/exported. For example, luxury goods/hunger rates could be studied.
+
 
 Answers to our Research Questions:
-* The regions in which undernourishment and hunger rates are high are correlated to regions that have low importation/ exportation (food). For example, the continent of Africa shows very high rates of undernourishment but low importation/ exportation and the continent of North America shows really low rates of undernourishment and high rates of importation/ exportation.
+* The regions in which undernourishment and hunger rates are high are generally correlated to regions that have low importation/ exportation (food). For example, the continent of Africa shows very high rates of undernourishment but low importation/ exportation and the continent of North America shows really low rates of undernourishment and high rates of importation/ exportation. However, it is important to note correlation does not imply causation and that hunger may be caused by other factors such as war or famine.
 
-* Some of the countries that have the highest rates of hunger and malnutrition are Afghanistan (30.3%), Yemen (34.4%)  and most countries in Africa- countries such as Zimbabwe (46.6%), Central African Republic (61.8%), and Madagascar (43.1%). These countries have high rates of malnutrition and hunger due to low rates of importation/ exportation of food. From the graph above, it is evident that these variables directly correlate.
+* Some of the countries that have the highest rates of hunger and malnutrition are Afghanistan (30.3%), Yemen (34.4%)  and most countries in Africa- countries such as Zimbabwe (46.6%), Central African Republic (61.8%), and Madagascar (43.1%). These countries have high rates of malnutrition and hunger, possibly indicated by low rates of importation / exportation of food. From the graph above, it is evident that these variables generally correlate.
 
 
 ## References 
@@ -116,7 +126,7 @@ Answers to our Research Questions:
 The main challenge for me in this project was working with all the new libraries and servers. This class was my first time working collaboratively on GitHub and I faced merge conflicts a few times that I found were challenging to solve. This was also my first time using Shiny in R. I had to look through the documentation many times to try to find ways to accomplish what I wanted. More specifically, creating a navigable page, effective widgets and formatting text were most challenging for me. Additionally, I found the group work in this project very challenging. It was hard to share code between groupmates and it seemed we all had a different vision for each part of the project that we had to settle on. These were issues I was stuck on, but now I feel I could effectively find information online to guide my coding in R. I also feel very comfortable with GitHub and the pushing and pulling process. Most importantly, I learned the data wrangling power of R and will definitely use it in the future for data analysis. Moving forward to future projects, I will make sure to define group roles much more clearly so we are all doing equal work.
 
 * Ryan: This project was definitely an exercise in reading online documentation and learning where to look for the answers to my problems. In working on this project, I learned to more critically think about why I was coding things in a certain way — and in doing so, our project went through many iterations. For example, on the final graph, we changed up our x axis variable many times until finally creating and arriving at the “food success” metric. We decided on this variable after putting in much thought on what purpose the graph served. Food success allowed us to encode an interplay of two variables into one: import/export values, and undernourishment percentages.
-In the future, I would definitely try to add more functionality to the graphs (for example, clicking on a country would make a label pop up and remain there for easy comparison.
+In the future, I would definitely try to add more functionality to the graphs (for example, clicking on a country would make a label pop up and remain there for easy comparison. I would also outline what each group member has to do/make deadlines for ourselves so that we stay on track.
 For me, minor frustrations arose in working with code that I did not write. Albeit simple code, much of which was very similar to code in previous assignments and examples in lecture, I still found that it took a bit of time to fully grasp the intricacies of my partners’ work. What pushed me to keep working (aside from not letting my group down, of course) was the little bells and whistles I found that I could add to graphs. Most of them did not come to fruition — for example, permanence on interactive graph labels or various sorting/classification widgets — but I am satisfied with the knowledge I gained in attempting to do so and the resultant from the knowledge I gained.
 
 * Jenny: I think this project has helped me understood more about r programming, data visualization, and it was interesting to learn and explore the shiny app. I think the shiny app is a really helpful tool to build an interactive report and have the users to better understanding the data and interact with the dataset themselves. I also enjoyed working with the group and discussing with each other to figure out our approaches. Our topic of discovering the relationship between the Importing and Exporting Food on Hunger Rates Globally is also worth to explore and we learned a lot about the global situation of hunger. One thing I found was challenging for our group is that it was difficult to represent the food success of each country by just looking at the world maps. Then our group members came up with the idea of using a mathematical function to quantify the level for the food success for each country. For future work of data analyzing, I think one of the most important things is to have a comprehensive and reliable source for the datasets, and this would be really helpful in the future analyzing work. for this project, the best dataset we found is still missing the data for some of the years, which has caused a little confusion when we were building up the models. I’m looking forward to performing more exciting data analysis projects in the data science field in the future and I will keep practicing my programming skills along the way.
@@ -125,7 +135,11 @@ For me, minor frustrations arose in working with code that I did not write. Albe
 
 
 ## Appendix 3: Use of Envisioning Cards
-Thus far, we have used envisioning cards to consider our datasets (for example, the long now card made us think about the time period our cards were dealing with). We also considered who made our datasets, and if the data gathered is excluding anybody who chose not to participate in whatever surveying methods used.
+> Throughout the course of our project, we have used envisioning cards to consider our path of work. For example, the temporally related cards like the long now card or the obsolescence made us think about the time period our cards were dealing with, and how time between different datasets might conflict. 
+The envisioning cards also helped us in our analyses: the “accounting for culture” card got us thinking: what if a country has a culture where luxury food goods — truffles, for example — are imported for ceremonies/traditions? These foods cannot nourish people, but they certainly are expensive. This was a possible (but not very likely) skew that may occur in our data. 
+
+We also considered who made our datasets, who was going to use our data, and if the data gathered is excluding anybody who chose not to participate in whatever surveying methods used. Unfortunately, some of these questions could not be answered, but the cards still granted valuable insights into nuances that we would not have considered otherwise. 
+
 
 
 ### Team Work Commitments
